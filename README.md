@@ -34,7 +34,7 @@ Budgeting API é uma API que recebe áudios com descrição de gastos, transcrev
 #### 2. Passo a Passo
 ```bash
 # Clone este repositório
-git clone https://github.com/CleitonPinto/Budgeting_Voice
+git clone https://github.com/CleitonPinto/Budgeting_Voice_One
 
 # Entre na pasta do projeto
 cd DIO-Budgeting
